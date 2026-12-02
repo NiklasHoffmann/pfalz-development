@@ -173,11 +173,29 @@ export function requireTrustedAdminOrigin(request: NextRequest) {
     return errorResponse('Forbidden', 403);
   }
 
-  if (requestOrigin !== getExpectedOrigin(request)) {
+  if (!isSameOriginHost(requestOrigin, getExpectedOrigin(request))) {
     return errorResponse('Forbidden', 403);
   }
 
   return null;
+}
+
+// getRequestHost() normalizes hosts to their hostname, so the expected
+// origin never carries a port. Compare protocol and hostname only, so that
+// admin hosts served on a non-default port (e.g. Tailscale Serve on :8443)
+// are not rejected.
+function isSameOriginHost(requestOrigin: string, expectedOrigin: string) {
+  try {
+    const actual = new URL(requestOrigin);
+    const expected = new URL(expectedOrigin);
+
+    return (
+      actual.protocol === expected.protocol &&
+      actual.hostname.toLowerCase() === expected.hostname.toLowerCase()
+    );
+  } catch {
+    return false;
+  }
 }
 
 export async function requireAdminRouteRateLimit(
