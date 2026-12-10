@@ -30,17 +30,17 @@ export const metadata: Metadata = {
         media: '(prefers-color-scheme: dark)',
       },
       {
-        url: '/favicon_light.png',
+        url: '/icons/favicon-light-192.png',
         type: 'image/png',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/favicon_dark.png',
+        url: '/icons/favicon-dark-192.png',
         type: 'image/png',
         media: '(prefers-color-scheme: dark)',
       },
     ],
-    apple: '/favicon_light.png',
+    apple: '/apple-touch-icon.png',
   },
   keywords: [
     'Webdesign Pfalz',

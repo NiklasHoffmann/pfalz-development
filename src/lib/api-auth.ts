@@ -13,8 +13,6 @@ const ADMIN_HEADER = 'x-admin-key';
 const ADMIN_API_KEY_ALLOWED_PATHS = [
   '/api/admin/staff/bootstrap',
   '/api/intake/uploads/',
-  '/api/users',
-  '/api/users/',
 ] as const;
 
 interface AdminAccessOptions {
