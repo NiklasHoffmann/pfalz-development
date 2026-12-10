@@ -13,6 +13,10 @@ export const routing = defineRouting({
 
   // Resolve the locale from the URL only to avoid redirect churn on the default locale.
   localeDetection: false,
+
+  // hreflang comes from page metadata only. The middleware's Link header used
+  // the code "pfl", which contradicted the HTML and is not valid for Google.
+  alternateLinks: false,
 });
 
 // Lightweight wrappers around Next.js' navigation APIs

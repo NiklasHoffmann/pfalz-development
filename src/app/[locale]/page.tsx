@@ -5,7 +5,7 @@ import { JsonLdScript } from '@/components/seo/JsonLdScript';
 import { siteConfig } from '@/config/site';
 import { getIndustryNavLabel, localeToBasePath } from '@/lib/locale-ui';
 import { getHeaderControlsCopy } from '@/lib/header-controls.server';
-import { PALATINATE_HREFLANG } from '@/lib/seo';
+import { localeRobotsMetadata, PALATINATE_HREFLANG } from '@/lib/seo';
 import { isTurnstileEnabled } from '@/lib/turnstile';
 import { buildWhatsAppHref } from '@/lib/whatsapp';
 import type {
@@ -410,6 +410,7 @@ export async function generateMetadata({
   return {
     title: seoTitle,
     description: seoDescription,
+    ...localeRobotsMetadata(locale),
     keywords: [
       'Webdesign Pfalz',
       'Webdesigner Pfalz',
@@ -437,7 +438,6 @@ export async function generateMetadata({
       languages: {
         de: '/',
         en: '/en',
-        [PALATINATE_HREFLANG]: '/pfl',
         'x-default': '/',
       },
     },

@@ -48,7 +48,7 @@ export async function generateMetadata({
       [PALATINATE_HREFLANG]: pathByLocale.pfl,
       'x-default': pathByLocale.de,
     },
-    title: t('privacy.title'),
+    title: `${t('privacy.title')} | ${siteConfig.name}`,
     description: t('privacy.overviewText'),
   });
 }
