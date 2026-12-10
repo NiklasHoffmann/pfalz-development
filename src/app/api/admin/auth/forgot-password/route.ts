@@ -13,7 +13,6 @@ import {
   getPasswordResetExpiryDate,
 } from '@/lib/auth/password-reset';
 import { sendAdminPasswordResetMail } from '@/lib/email';
-import { env } from '@/lib/env';
 import { logger } from '@/lib/logger';
 import connectToDatabase from '@/lib/mongodb';
 import AdminPasswordResetToken from '@/models/AdminPasswordResetToken';
