@@ -48,6 +48,22 @@ const nextConfig: NextConfig = {
       bodySizeLimit: '2mb',
     },
   },
+  async redirects() {
+    // Handled here (not in a page) so crawlers get a real 308 instead of a
+    // streamed 200 with a meta refresh.
+    return [
+      {
+        source: '/leistungen/branchen/ferienwohnung-website',
+        destination: '/branchen/ferienwohnung-website',
+        permanent: true,
+      },
+      {
+        source: '/:locale(en|pfl)/leistungen/branchen/ferienwohnung-website',
+        destination: '/:locale/branchen/ferienwohnung-website',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
