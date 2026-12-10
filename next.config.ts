@@ -35,9 +35,11 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [24, 28, 35, 40, 45, 50, 60, 75, 100],
     remotePatterns: [
+      // Only hosts the site actually uses. A wildcard would turn /_next/image
+      // into an open image proxy for any URL on the internet.
       {
         protocol: 'https',
-        hostname: '**',
+        hostname: 'images.unsplash.com',
       },
     ],
   },
