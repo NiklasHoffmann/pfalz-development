@@ -1,3 +1,4 @@
+import { siteConfig } from '@/config/site';
 import { env } from './env';
 
 type TurnstileVerificationResponse = {
@@ -10,6 +11,11 @@ export function isTurnstileEnabled(): boolean {
     env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?.trim() &&
     env.TURNSTILE_SECRET_KEY?.trim()
   );
+}
+
+/** Whether direct contact details are hidden until a Turnstile check passes. */
+export function isDirectContactProtected(): boolean {
+  return siteConfig.contact.protectDirectContact && isTurnstileEnabled();
 }
 
 export async function verifyTurnstileToken(

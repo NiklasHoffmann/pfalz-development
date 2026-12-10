@@ -104,11 +104,21 @@
       },
       "packages": {
         "title": "Packages for typical projects",
-        "note": "It is important to me that smaller businesses can also achieve a professional online presence. That is why I deliberately start with an affordable entry point from EUR 1,090 that can be expanded flexibly when needed.",
-        "supportNote": "In the minimal package, hosting is mandatory and included (from EUR 9 per month). In all other packages, hosting can be added from EUR 9 per month. Maintenance and updates from EUR 109 per month.",
+        "note": "It is important to me that smaller businesses can also achieve a professional online presence. That is why the Start package offers an affordable entry point from EUR 1,090 that can be expanded flexibly when needed.",
+        "supportNote": "In the Start package, hosting is mandatory and included (from EUR 9 per month). In all other packages, hosting can be added from EUR 9 per month. Maintenance and updates from EUR 109 per month.",
         "detailsCta": "View package details",
         "modalIncludesTitle": "What is included",
         "items": [
+          {
+            "name": "Start",
+            "description": "From EUR 1,090. For businesses that need a clean, professional presence quickly and affordably. Hosting is always included here.",
+            "highlights": [
+              "One clear page with all the key information about your business",
+              "Contact by phone, WhatsApp and form, right where visitors need it",
+              "Imprint and privacy page included",
+              "Hosting on my server included (from EUR 9 per month)"
+            ]
+          },
           {
             "name": "Compact",
             "description": "From EUR 1,690. For smaller businesses that want to broaden their content and present themselves with a clear, coherent overall presence.",
@@ -127,7 +137,8 @@
               "Up to 8 pages including accommodation, surroundings, and amenities",
               "Inquiry flow and booking-oriented call-to-actions",
               "Multilingual structure prepared for German and English"
-            ]
+            ],
+            "featured": true
           },
           {
             "name": "Custom",
@@ -159,7 +170,7 @@
           },
           {
             "question": "Can I also get hosting and maintenance?",
-            "answer": "Yes. Website creation, hosting, and ongoing maintenance can all be handled together in one setup. In the minimal package, hosting is mandatory and included (from EUR 9 per month). In all other packages, hosting can be added from EUR 9 per month. Maintenance and updates from EUR 109 per month."
+            "answer": "Yes. Website creation, hosting, and ongoing maintenance can all be handled together in one setup. In the Start package, hosting is mandatory and included (from EUR 9 per month). In all other packages, hosting can be added from EUR 9 per month. Maintenance and updates from EUR 109 per month."
           },
           {
             "question": "Is an English version possible too?",

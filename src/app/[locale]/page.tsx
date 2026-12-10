@@ -6,7 +6,7 @@ import { siteConfig } from '@/config/site';
 import { getIndustryNavLabel, localeToBasePath } from '@/lib/locale-ui';
 import { getHeaderControlsCopy } from '@/lib/header-controls.server';
 import { localeRobotsMetadata, PALATINATE_HREFLANG } from '@/lib/seo';
-import { isTurnstileEnabled } from '@/lib/turnstile';
+import { isDirectContactProtected } from '@/lib/turnstile';
 import { buildWhatsAppHref } from '@/lib/whatsapp';
 import type {
   CardItem,
@@ -485,7 +485,7 @@ export default async function HomePage({ params }: HomePageProps) {
   const contactDetails = t.raw('home.contact') as ContactDetails;
   const contactFormCopy = t.raw('home.contact.form') as ContactFormCopy;
   const legalT = await getTranslations({ locale, namespace: 'legal' });
-  const hasProtectedContactReveal = isTurnstileEnabled();
+  const hasProtectedContactReveal = isDirectContactProtected();
   const resolvedContactDetails: ContactDetails = {
     ...contactDetails,
     ownerName: siteConfig.creator.name,
@@ -674,7 +674,7 @@ export default async function HomePage({ params }: HomePageProps) {
             telephone: siteConfig.contact.phoneHref,
           }),
     },
-    sameAs: [siteConfig.links.github],
+    sameAs: [siteConfig.links.googleBusiness],
     areaServed: [
       {
         '@type': 'AdministrativeArea',

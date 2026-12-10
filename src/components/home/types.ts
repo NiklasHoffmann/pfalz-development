@@ -37,6 +37,7 @@ export type PackageItem = {
   name: string;
   description: string;
   highlights: string[];
+  featured?: boolean;
 };
 
 export type ContactDetails = {

@@ -133,6 +133,7 @@ export function getMobileDockItems(
   const homeHref = basePath || '/';
   const shortLabels = getMobileShortLabels(locale);
   const shouldHideDirectContactLinks = Boolean(
+    siteConfig.contact.protectDirectContact &&
     process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?.trim()
   );
   const whatsAppMessageByLocale = {

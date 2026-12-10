@@ -104,11 +104,21 @@
       },
       "packages": {
         "title": "Pakete für typische Projekte",
-        "note": "Auch kleinere Betriebe sollen professionell online sichtbar werden. Deshalb gibt es einen klaren Einstieg ab 1.090 EUR, der sich bei Bedarf sauber erweitern lässt.",
-        "supportNote": "Im Minimalpaket ist Hosting verpflichtend enthalten (ab 9 EUR pro Monat). Bei allen anderen Paketen kannst du Hosting ab 9 EUR pro Monat dazubuchen. Pflege und Updates ab 109 EUR pro Monat.",
+        "note": "Auch kleinere Betriebe sollen professionell online sichtbar werden. Deshalb gibt es mit dem Start-Paket einen klaren Einstieg ab 1.090 EUR, der sich bei Bedarf sauber erweitern lässt.",
+        "supportNote": "Im Start-Paket ist Hosting verpflichtend enthalten (ab 9 EUR pro Monat). Bei allen anderen Paketen kannst du Hosting ab 9 EUR pro Monat dazubuchen. Pflege und Updates ab 109 EUR pro Monat.",
         "detailsCta": "Leistungen ansehen",
         "modalIncludesTitle": "Das ist enthalten",
         "items": [
+          {
+            "name": "Start",
+            "description": "Ab 1.090 EUR. Für Betriebe, die schnell und günstig einen sauberen, professionellen Auftritt brauchen. Hosting ist hier fest dabei.",
+            "highlights": [
+              "Eine übersichtliche Seite mit allen wichtigen Infos zu deinem Betrieb",
+              "Kontakt per Telefon, WhatsApp und Formular direkt erreichbar",
+              "Impressum und Datenschutz eingebunden",
+              "Hosting auf meinem Server inklusive (ab 9 EUR pro Monat)"
+            ]
+          },
           {
             "name": "Kompakt",
             "description": "Ab 1.690 EUR. Für kleinere Betriebe, die ihren Auftritt inhaltlich breiter aufstellen und als klare, stimmige Gesamtpräsenz zeigen möchten.",
@@ -127,7 +137,8 @@
               "Bis zu 8 Seiten inklusive Unterkunft, Umgebung und Ausstattung",
               "Anfrage- und Belegungsweg mit klaren Buttons zur Kontaktaufnahme",
               "Mehrsprachige Struktur für Deutsch und Englisch vorbereitet"
-            ]
+            ],
+            "featured": true
           },
           {
             "name": "Individuell",
@@ -159,7 +170,7 @@
           },
           {
             "question": "Kann ich Hosting und Betreuung ebenfalls bekommen?",
-            "answer": "Ja. Erstellung, Hosting und laufende Betreuung bekommst du aus einer Hand. Im Minimalpaket ist Hosting verpflichtend enthalten (ab 9 EUR pro Monat), bei allen anderen Paketen kannst du es ab 9 EUR pro Monat dazubuchen. Pflege und Updates ab 109 EUR pro Monat."
+            "answer": "Ja. Erstellung, Hosting und laufende Betreuung bekommst du aus einer Hand. Im Start-Paket ist Hosting verpflichtend enthalten (ab 9 EUR pro Monat), bei allen anderen Paketen kannst du es ab 9 EUR pro Monat dazubuchen. Pflege und Updates ab 109 EUR pro Monat."
           },
           {
             "question": "Ist auch eine englische Version möglich?",

@@ -5,7 +5,7 @@ import { RevealOnScroll } from '@/components/ui/RevealOnScroll';
 import type { SeoPageContent } from '@/content/seo/types';
 import { siteConfig } from '@/config/site';
 import { getHeaderControlsCopy } from '@/lib/header-controls.server';
-import { isTurnstileEnabled } from '@/lib/turnstile';
+import { isDirectContactProtected } from '@/lib/turnstile';
 import { buildWhatsAppHref } from '@/lib/whatsapp';
 import { getTranslations } from 'next-intl/server';
 
@@ -65,7 +65,7 @@ export async function SeoLandingPage({
     locale,
     siteConfig.name
   );
-  const shouldHideDirectContactLinks = isTurnstileEnabled();
+  const shouldHideDirectContactLinks = isDirectContactProtected();
   const basePath = locale === 'de' ? '' : `/${locale}`;
   const homeHref = basePath || '/';
   const homeLinkHref = '/';

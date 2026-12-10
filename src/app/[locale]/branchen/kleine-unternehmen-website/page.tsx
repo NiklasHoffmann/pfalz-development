@@ -10,7 +10,7 @@ import {
   localeToPathPrefix,
   PALATINATE_HREFLANG,
 } from '@/lib/seo';
-import { isTurnstileEnabled } from '@/lib/turnstile';
+import { isDirectContactProtected } from '@/lib/turnstile';
 import { siteConfig } from '@/config/site';
 
 interface KleineUnternehmenWebsitePageProps {
@@ -62,7 +62,7 @@ export default async function KleineUnternehmenWebsitePage({
     locale,
     content,
     canonicalUrl,
-    hideDirectContactLinks: isTurnstileEnabled(),
+    hideDirectContactLinks: isDirectContactProtected(),
   });
 
   return (

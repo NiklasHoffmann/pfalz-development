@@ -5,7 +5,7 @@ import type { NavItem } from '@/components/home/types';
 import { RevealOnScroll } from '@/components/ui/RevealOnScroll';
 import { siteConfig } from '@/config/site';
 import { getHeaderControlsCopy } from '@/lib/header-controls.server';
-import { isTurnstileEnabled } from '@/lib/turnstile';
+import { isDirectContactProtected } from '@/lib/turnstile';
 import { buildWhatsAppHref } from '@/lib/whatsapp';
 import { getTranslations } from 'next-intl/server';
 import { createPageMetadata, PALATINATE_HREFLANG } from '@/lib/seo';
@@ -63,7 +63,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
   const imprintHref = `${basePath}/impressum`;
   const privacyEmail =
     siteConfig.contact.privacyEmail || siteConfig.contact.email;
-  const footerWhatsAppHref = isTurnstileEnabled()
+  const footerWhatsAppHref = isDirectContactProtected()
     ? undefined
     : buildWhatsAppHref(
         siteConfig.contact.whatsAppDisplay,
