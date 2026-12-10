@@ -12,7 +12,6 @@ export function useZodForm<T extends FieldValues>(
 ): UseFormReturn<T> {
   // @ts-expect-error - Type compatibility between zod and react-hook-form versions
   return useForm<T>({
-    // @ts-expect-error - Resolver typing is narrower than react-hook-form expects here
     resolver: zodResolver(options.schema),
     // @ts-expect-error - Partial default values are valid for this hook wrapper
     defaultValues: options.defaultValues,

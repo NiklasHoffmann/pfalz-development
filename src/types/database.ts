@@ -6,15 +6,6 @@ export interface BaseDocument extends Document {
   updatedAt: Date;
 }
 
-// User Document
-export interface IUser extends BaseDocument {
-  name: string;
-  email: string;
-  avatar?: string;
-  role: 'user' | 'admin';
-  isActive: boolean;
-}
-
 // QR Scan Document
 export interface IQrScan extends BaseDocument {
   code: 'vk' | 'fl' | 'pub';

@@ -12,12 +12,6 @@
     "priority": 0.9
   },
   {
-    "path": "/pfl",
-    "lastModified": "2026-05-11T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.9
-  },
-  {
     "path": "/leistungen",
     "lastModified": "2026-05-11T00:00:00.000Z",
     "changeFrequency": "weekly",
@@ -222,108 +216,6 @@
     "priority": 0.6
   },
   {
-    "path": "/pfl/leistungen",
-    "lastModified": "2026-05-11T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.8
-  },
-  {
-    "path": "/pfl/leistungen/webdesign-pfalz",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/leistungen/webentwicklung-pfalz",
-    "lastModified": "2026-05-11T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/leistungen/website-relaunch",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/leistungen/website-wartung",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/branchen",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.8
-  },
-  {
-    "path": "/pfl/branchen/ferienwohnung-website",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/branchen/handwerk-website",
-    "lastModified": "2026-05-11T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/branchen/kleine-unternehmen-website",
-    "lastModified": "2026-05-11T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/branchen/restaurant-website",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/branchen/weingut-sektgut-website",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/orte",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.8
-  },
-  {
-    "path": "/pfl/orte/webdesign-neustadt",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/orte/webdesign-landau",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/orte/webdesign-speyer",
-    "lastModified": "2026-04-12T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.7
-  },
-  {
-    "path": "/pfl/ratgeber/website-checkliste-lokale-betriebe",
-    "lastModified": "2026-05-11T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.6
-  },
-  {
-    "path": "/pfl/ratgeber/website-kosten-pfalz",
-    "lastModified": "2026-05-11T00:00:00.000Z",
-    "changeFrequency": "weekly",
-    "priority": 0.6
-  },
-  {
     "path": "/impressum",
     "lastModified": "2026-03-01T00:00:00.000Z",
     "changeFrequency": "monthly",
@@ -343,18 +235,6 @@
   },
   {
     "path": "/en/datenschutz",
-    "lastModified": "2026-03-01T00:00:00.000Z",
-    "changeFrequency": "monthly",
-    "priority": 0.2
-  },
-  {
-    "path": "/pfl/impressum",
-    "lastModified": "2026-03-01T00:00:00.000Z",
-    "changeFrequency": "monthly",
-    "priority": 0.2
-  },
-  {
-    "path": "/pfl/datenschutz",
     "lastModified": "2026-03-01T00:00:00.000Z",
     "changeFrequency": "monthly",
     "priority": 0.2

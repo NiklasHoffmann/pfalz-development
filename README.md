@@ -280,7 +280,6 @@ The image uses a standalone Next.js production build and starts with `node serve
 
 ## Additional Documentation
 
-- `USAGE.md` for implementation examples
 - `docs/admin-subdomain.md` for a clean `admin.<domain>` setup, including Coolify
 - `docs/tailscale-admin-vps.md` for a private Tailscale-based admin setup on a VPS
 - Private planning, client, and operating documents are intentionally kept outside the public repository

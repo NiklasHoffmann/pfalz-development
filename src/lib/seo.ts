@@ -36,6 +36,35 @@ export function getLocalizedContent(
   return localizedContent[toSeoLocale(locale)];
 }
 
+/**
+ * Google only accepts ISO 639-1 language codes in hreflang. The Palatinate
+ * locale has none, so it is left out of the alternate-language cluster.
+ */
+export function withoutPalatinateAlternate(
+  languages: Record<string, string>
+): Record<string, string> {
+  const { [PALATINATE_HREFLANG]: _palatinate, ...rest } = languages;
+  return rest;
+}
+
+/**
+ * The Palatinate version stays online for visitors but is kept out of search
+ * results, so it does not compete with the German pages for the same queries.
+ */
+export function localeRobotsMetadata(locale: string): Pick<Metadata, 'robots'> {
+  // Return no key at all for indexable locales: an explicit `robots: undefined`
+  // would drop the layout's index/follow defaults.
+  if (locale !== 'pfl') return {};
+
+  return {
+    robots: {
+      index: false,
+      follow: true,
+      googleBot: { index: false, follow: true },
+    },
+  };
+}
+
 export function createPageMetadata({
   locale,
   canonicalPath,
@@ -54,9 +83,10 @@ export function createPageMetadata({
       absolute: title,
     },
     description,
+    ...localeRobotsMetadata(locale),
     alternates: {
       canonical: canonicalPath,
-      languages,
+      languages: withoutPalatinateAlternate(languages),
     },
     openGraph: {
       type: 'website',

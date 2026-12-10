@@ -48,7 +48,7 @@ export async function generateMetadata({
       [PALATINATE_HREFLANG]: pathByLocale.pfl,
       'x-default': pathByLocale.de,
     },
-    title: t('imprint.title'),
+    title: `${t('imprint.title')} | ${siteConfig.name}`,
     description: t('imprint.noticeText'),
   });
 }

@@ -35,9 +35,11 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [24, 28, 35, 40, 45, 50, 60, 75, 100],
     remotePatterns: [
+      // Only hosts the site actually uses. A wildcard would turn /_next/image
+      // into an open image proxy for any URL on the internet.
       {
         protocol: 'https',
-        hostname: '**',
+        hostname: 'images.unsplash.com',
       },
     ],
   },
@@ -45,6 +47,22 @@ const nextConfig: NextConfig = {
     serverActions: {
       bodySizeLimit: '2mb',
     },
+  },
+  async redirects() {
+    // Handled here (not in a page) so crawlers get a real 308 instead of a
+    // streamed 200 with a meta refresh.
+    return [
+      {
+        source: '/leistungen/branchen/ferienwohnung-website',
+        destination: '/branchen/ferienwohnung-website',
+        permanent: true,
+      },
+      {
+        source: '/:locale(en|pfl)/leistungen/branchen/ferienwohnung-website',
+        destination: '/:locale/branchen/ferienwohnung-website',
+        permanent: true,
+      },
+    ];
   },
   async headers() {
     return [
