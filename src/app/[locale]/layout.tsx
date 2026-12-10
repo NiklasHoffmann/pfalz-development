@@ -143,12 +143,6 @@ export default async function LocaleLayout({
       className="loading"
     >
       <head>
-        <link
-          rel="preconnect"
-          href="https://challenges.cloudflare.com"
-          crossOrigin=""
-        />
-        <link rel="dns-prefetch" href="//challenges.cloudflare.com" />
         <script
           nonce={nonce}
           suppressHydrationWarning

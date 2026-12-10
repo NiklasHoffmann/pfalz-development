@@ -5,7 +5,7 @@ import type { NavItem } from '@/components/home/types';
 import { RevealOnScroll } from '@/components/ui/RevealOnScroll';
 import { siteConfig } from '@/config/site';
 import { getHeaderControlsCopy } from '@/lib/header-controls.server';
-import { isTurnstileEnabled } from '@/lib/turnstile';
+import { isDirectContactProtected } from '@/lib/turnstile';
 import { buildWhatsAppHref } from '@/lib/whatsapp';
 import { getTranslations } from 'next-intl/server';
 import { createPageMetadata, PALATINATE_HREFLANG } from '@/lib/seo';
@@ -60,7 +60,7 @@ export default async function ImpressumPage({ params }: ImpressumPageProps) {
   const commonT = await getTranslations({ locale, namespace: 'common' });
   const homeHref = locale === 'de' ? '/' : `/${locale}`;
   const basePath = locale === 'de' ? '' : `/${locale}`;
-  const shouldHideOptionalContactLinks = isTurnstileEnabled();
+  const shouldHideOptionalContactLinks = isDirectContactProtected();
   const footerWhatsAppHref = shouldHideOptionalContactLinks
     ? undefined
     : buildWhatsAppHref(
